@@ -115,6 +115,9 @@ Broader radar perception lists (non-mmWave-specific but useful for cross-referen
 | TRK-09 | 2024 | Waffle: Waterproof mmWave-based Sensing Inside Bathrooms with Running Water | ACM IMWUT | DOI: https://doi.org/10.1145/3631458 |
 | TRK-10 | 2024 | Fast Human Action Recognition via mmWave Radar Point Clouds | ACM (conference proceedings) | DOI: https://doi.org/10.1145/3627673.3679787 |
 | TRK-11 | 2025 | DragonFly: Drone-based 3D Localization of Backscatter Tags Using mmWave Radar | ACM MobiCom | DOI: https://doi.org/10.1145/3680207.3765269 |
+| TRK-12 | 2026 | Doppler Prompting for Stable mmWave-based Human Pose Estimation | ICML | arXiv: https://arxiv.org/abs/2605.13233 · Code: https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation |
+| TRK-13 | 2026 | Why Learn What Physics Already Knows? Realizing Agile mmWave-based Human Pose Estimation via Physics-Guided Preprocessing | IEEE ICME | DOI: https://doi.org/10.1109/icme66108.2026.11790633 · Code: https://github.com/DandongExpress/Agile-MmWave-Hpe |
+| TRK-14 | 2026 | Person Parametric Physics-informed Representation for mmWave-based Human Pose Estimation | ACM IMWUT | arXiv: https://arxiv.org/abs/2512.23054 · Code: https://github.com/DandongExpress/PPPR |
 
 [↑ Top](#awesome-mmwave-sensing)
 
@@ -128,6 +131,8 @@ Broader radar perception lists (non-mmWave-specific but useful for cross-referen
   https://github.com/robotics-upo/ti_mmwave_rospkg
 - **TI mmWave SDK (official)** — Firmware + reference processing chain for IWR/AWR devices.  
   https://www.ti.com/tool/MMWAVE-SDK
+- **RadarHPE-Toolbox** — Step-by-step tutorial and PyTorch code for mmWave human pose estimation, from the raw radar signal to a 3D pose.  
+  https://github.com/DandongExpress/RadarHPE-Toolbox
 - ⭐ **mmWave Preprocessing Tool for Heartbeat Estimation** https://github.com/phish-tech/mmWave-Heartbeat-Dataset-Preprocessing-Toolbox  
 
 [↑ Top](#awesome-mmwave-sensing)
