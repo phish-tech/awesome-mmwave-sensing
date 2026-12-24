@@ -119,6 +119,9 @@
 | TRK-09 | 2024 | PmTrack: Enabling Personalized mmWave-based Human Tracking in Commodity Smart Home | ACM IMWUT | https://doi.org/10.1145/3631433 |
 | TRK-10 | 2024 | Waffle: Waterproof mmWave-based Sensing Inside Bathrooms with Running Water | ACM IMWUT | https://doi.org/10.1145/3631458 |
 | TRK-11 | 2025 | DragonFly: Drone-based 3D Localization of Backscatter Tags Using mmWave Radar | ACM MobiCom | https://doi.org/10.1145/3680207.3765269 |
+| TRK-12 | 2026 | Doppler Prompting for Stable mmWave-based Human Pose Estimation | ICML | https://arxiv.org/abs/2605.13233 · 代码：https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation |
+| TRK-13 | 2026 | Why Learn What Physics Already Knows? Realizing Agile mmWave-based Human Pose Estimation via Physics-Guided Preprocessing | IEEE ICME | https://doi.org/10.1109/icme66108.2026.11790633 · 代码：https://github.com/DandongExpress/Agile-MmWave-Hpe |
+| TRK-14 | 2026 | Person Parametric Physics-informed Representation for mmWave-based Human Pose Estimation | ACM IMWUT | https://arxiv.org/abs/2512.23054 · 代码：https://github.com/DandongExpress/PPPR |
 
 [↑ 回到顶部](#awesome-mmwave-sensing)
 
@@ -129,6 +132,7 @@
 - **OpenRadar**：https://github.com/PreSenseRadar/OpenRadar  
 - **ti_mmwave_rospkg**：https://github.com/robotics-upo/ti_mmwave_rospkg  
 - **TI mmWave SDK (官方)**：https://www.ti.com/tool/MMWAVE-SDK  
+- **RadarHPE-Toolbox**（毫米波人体姿态估计教程与代码）：https://github.com/DandongExpress/RadarHPE-Toolbox  
 - ⭐ **mmWave Preprocessing Tool for Heartbeat Estimation** https://github.com/phish-tech/mmWave-Heartbeat-Dataset-Preprocessing-Toolbox  
 
 [↑ 回到顶部](#awesome-mmwave-sensing)
